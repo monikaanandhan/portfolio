@@ -1,0 +1,92 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+body{
+    font-family: "Young Serif", serif;
+}
+.container{
+    padding: 50px;
+}
+.section-one{
+    color: white;
+    background-color: black;
+    padding: 20px;
+}
+.section-one__name{
+    font-size:xx-large;
+}
+.section-one__contact{
+    text-decoration:none;
+    background-color: orangered;
+    color: white;
+    padding-left: 3px;
+    padding-right: 3px;
+    display:inline-block;
+    margin-top: 2px;
+}
+.section-two,.section-three,.section-four,.section-five{
+    margin-top:20px;
+}
+.section-two__desc,.section-three__desc,.section-four__desc,.section-five__desc
+{
+    margin-top:20px;
+}
+.section-five{
+    background-color: black;
+    color: white;
+}
+.section-five__title a{
+    color:skyblue;
+}
+.section-three li{
+    list-style: none;
+}
+.section-four__list{
+    list-style: none;
+}
+.section-three{
+    background-color:#4729C4;
+    color: white;
+    display: inline-block;
+    padding: 20px;
+    border-radius:10px;
+    height:200px;
+    width:150px;
+    vertical-align: top;
+
+}
+.section-four{
+    background-color:#C46513;
+    color: white;
+    display: inline-block;
+    padding: 20px;
+    border-radius:10px;
+    height:200px;
+    width:800px;
+    vertical-align: top;
+
+}
+.section-five{
+    padding: 20px;
+}
+.section-form{
+    margin-top: 20px;
+}
+.section-form__input,.section-form__textarea,.section-form__submit{
+    margin-top: 20px;
+}
+.section-form__input{
+    padding: 20px;
+    border:none;
+    border-bottom:solid black 1px;
+}
+.section-form__textarea{
+    padding: 20px;
+    border:solid black 1px;
+}
+.section-form__submit{
+    background-color: orangered;
+    padding: 5px;
+    border: none;
+}
